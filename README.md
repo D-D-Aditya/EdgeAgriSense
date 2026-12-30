@@ -179,6 +179,9 @@ app/src/
 
 ### Prerequisites
 - Android Studio with **Android SDK 37** and **JDK 25** (configured via `gradle/gradle-daemon-jvm.properties`)
+- If building a fresh clone from the command line without opening Android Studio first, set `ANDROID_HOME` (or create a `local.properties` file, which is gitignored):
+  - **Windows PowerShell:** `$env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"`
+  - **Linux / macOS:** `export ANDROID_HOME="$HOME/Android/Sdk"` *(or `~/Library/Android/sdk` on macOS)*
 
 ### Commands
 
