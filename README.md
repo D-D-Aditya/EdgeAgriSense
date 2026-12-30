@@ -185,20 +185,40 @@ app/src/
 
 ### Commands
 
+**Clone the repository:**
 ```bash
-# Clone the repository
 git clone https://github.com/D-D-Aditya/EdgeAgriSense.git
 cd EdgeAgriSense
+```
 
+**Linux / macOS:**
+```bash
 # Run local JVM unit tests
-./gradlew testDebugUnitTest          # Linux / macOS
-.\gradlew.bat testDebugUnitTest      # Windows PowerShell
+./gradlew testDebugUnitTest
 
 # Build a debug APK
 ./gradlew assembleDebug
 
-# Run instrumented device/emulator tests (requires connected device)
+# Install and keep the app on a connected device/emulator
+./gradlew installDebug
+
+# Run instrumented device/emulator tests (uninstalls the app when finished)
 ./gradlew connectedDebugAndroidTest
+```
+
+**Windows (PowerShell):**
+```powershell
+# Run local JVM unit tests
+.\gradlew.bat testDebugUnitTest
+
+# Build a debug APK
+.\gradlew.bat assembleDebug
+
+# Install and keep the app on a connected device/emulator
+.\gradlew.bat installDebug
+
+# Run instrumented device/emulator tests (uninstalls the app when finished)
+.\gradlew.bat connectedDebugAndroidTest
 ```
 
 > **Debug diagnostics note:** When `BuildConfig.DEBUG` is `true`, `DiseaseClassifier` writes the latest inference crop/input (`captured_crop.png`, `model_input.png`, `model_input.rgb`, `scores.json`) to app-private storage (`files/scan_diagnostic/`) to support automated verification in `DiseaseClassifierTest`. This is disabled in release builds.
