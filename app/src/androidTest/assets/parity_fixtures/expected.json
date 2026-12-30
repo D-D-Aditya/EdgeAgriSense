@@ -1,0 +1,46 @@
+[
+  {
+    "file": "class_0_0.png",
+    "raw_rgb_file": "class_0_0.rgb",
+    "source": "Bacterial leaf blight/DSC_0370.jpg",
+    "actual_label": 0,
+    "int8_probabilities": [
+      0.94921875,
+      0.05078125
+    ],
+    "predicted_label": 0
+  },
+  {
+    "file": "class_0_1.png",
+    "raw_rgb_file": "class_0_1.rgb",
+    "source": "Bacterial leaf blight/DSC_0374.JPG",
+    "actual_label": 0,
+    "int8_probabilities": [
+      0.84765625,
+      0.15234375
+    ],
+    "predicted_label": 0
+  },
+  {
+    "file": "class_1_0.png",
+    "raw_rgb_file": "class_1_0.rgb",
+    "source": "Brown spot/DSC_0106.jpg",
+    "actual_label": 1,
+    "int8_probabilities": [
+      0.01953125,
+      0.98046875
+    ],
+    "predicted_label": 1
+  },
+  {
+    "file": "class_1_1.png",
+    "raw_rgb_file": "class_1_1.rgb",
+    "source": "Brown spot/DSC_0109.jpg",
+    "actual_label": 1,
+    "int8_probabilities": [
+      0.05859375,
+      0.94140625
+    ],
+    "predicted_label": 1
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 0,
+    "folder": "Bacterial leaf blight",
+    "display_name": "Bacterial Leaf Blight",
+    "local_name": "जिवाणू करपा",
+    "category": "Bacterial",
+    "severity": "High Risk",
+    "is_healthy": false
+  },
+  {
+    "id": 1,
+    "folder": "Brown spot",
+    "display_name": "Brown Spot",
+    "local_name": "तपकिरी ठिपके",
+    "category": "Fungal",
+    "severity": "Moderate Risk",
+    "is_healthy": false
+  },
+  {
+    "id": 2,
+    "folder": "Leaf smut",
+    "display_name": "Leaf Smut",
+    "local_name": "काजळी रोग",
+    "category": "Fungal",
+    "severity": "Moderate Risk",
+    "is_healthy": false
+  },
+  {
+    "id": 3,
+    "folder": "healthy",
+    "display_name": "Healthy Crop",
+    "local_name": "निरोगी पीक",
+    "category": "Healthy",
+    "severity": "No Risk",
+    "is_healthy": true
+  }
+]

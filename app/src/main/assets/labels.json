@@ -1,0 +1,22 @@
+[
+  {
+    "id": 0,
+    "folder": "Bacterial leaf blight",
+    "display_name": "Bacterial Leaf Blight"
+  },
+  {
+    "id": 1,
+    "folder": "Brown spot",
+    "display_name": "Brown Spot"
+  },
+  {
+    "id": 2,
+    "folder": "Leaf smut",
+    "display_name": "Leaf Smut"
+  },
+  {
+    "id": 3,
+    "folder": "healthy",
+    "display_name": "Healthy Crop"
+  }
+]

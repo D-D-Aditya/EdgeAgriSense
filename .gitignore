@@ -1,0 +1,38 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Gradle / Kotlin / Build outputs (no leading slash so app/build/ is ignored too)
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local environment & IDE files
+local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+/.tools/
+
+# Signing keys, Firebase configs, and secrets
+*.jks
+*.keystore
+*.pepk
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+google-services.json
+.env
+.env.*
+
+# Private / non-code folders
+/submission/

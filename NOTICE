@@ -1,0 +1,19 @@
+EdgeAgriSense (EASv.2.1)
+Copyright 2026 Aditya Dongre
+
+This product includes software developed by Aditya Dongre
+(https://github.com/d-d-aditya).
+
+Algorithm & Third-Party Attributions:
+- Separable antialiased bilinear resizing in
+  app/src/main/java/com/example/edgeagrisense/ml/NotebookImagePreparation.kt
+  follows the algorithm in Python Pillow (libImaging/Resample.c),
+  https://github.com/python-pillow/Pillow (HPND License).
+- Bundled TensorFlow Lite model (app/src/main/assets/eas_mobilenet_quant.tflite)
+  uses MobileNetV2 transfer learning trained on rice leaf disease imagery
+  (including the Rice Leaf Diseases dataset, vbookshelf / UCI Machine Learning
+  Repository). Verify the upstream dataset license before redistributing raw
+  training data.
+- AndroidX, Jetpack Compose, Material 3, CameraX, Room, Kotlin Coroutines, and
+  TensorFlow Lite libraries are distributed by their respective authors under
+  the Apache License, Version 2.0.

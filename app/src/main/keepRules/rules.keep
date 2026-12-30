@@ -1,0 +1,6 @@
+# Keep TensorFlow Lite native & Java classes and Room database constructors for release R8 builds.
+-keep class org.tensorflow.lite.** { *; }
+-dontwarn org.tensorflow.lite.**
+-keepclassmembers class * extends androidx.room.RoomDatabase {
+    <init>();
+}

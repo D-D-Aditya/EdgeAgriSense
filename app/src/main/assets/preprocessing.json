@@ -1,0 +1,19 @@
+{
+  "size": [
+    224,
+    224
+  ],
+  "channel_order": "RGB",
+  "orientation": "apply EXIF/camera rotation before resize",
+  "resize": "whole-image Pillow-compatible separable antialiased bilinear resize to 224x224",
+  "padding": null,
+  "interpolation": "Pillow bilinear; verified against 4-class INT8 runtime parity fixtures",
+  "external_real_value_range": [
+    0,
+    255
+  ],
+  "pixel_rounding": "uint8 RGB pixels before quantization",
+  "normalization": "embedded in graph: pixel/127.5 - 1; DO NOT repeat in Android",
+  "input_quantization": "INT8 scale=1, zero_point=-128",
+  "output_dequantization": "INT8 scale=1/256, zero_point=-128"
+}
